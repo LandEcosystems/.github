@@ -9,13 +9,13 @@ LandEcosystems is a github organization focused on providing tools, methods and 
 <table>
   <tr>
     <td>
-      <a href="https://github.com/LandEcosystems/Sindbad.jl"><img alt="LandEcosystems/Sindbad.jl" src="https://opengraph.githubassets.com/1/LandEcosystems/Sindbad.jl" width="400" /></a>
-    </td>
-    <td>
       <a href="https://github.com/LandEcosystems/ErrorMetrics.jl"><img alt="LandEcosystems/ErrorMetrics.jl" src="https://opengraph.githubassets.com/1/LandEcosystems/ErrorMetrics.jl" width="400" /></a>
     </td>
     <td>
       <a href="https://github.com/LandEcosystems/OmniTools.jl"><img alt="LandEcosystems/OmniTools.jl" src="https://opengraph.githubassets.com/1/LandEcosystems/OmniTools.jl" width="400" /></a>
+    </td>
+    <td>
+      <a href="https://github.com/LandEcosystems/Sindbad.jl"><img alt="LandEcosystems/Sindbad.jl" src="https://opengraph.githubassets.com/1/LandEcosystems/Sindbad.jl" width="400" /></a>
     </td>
   </tr>
   <tr>
